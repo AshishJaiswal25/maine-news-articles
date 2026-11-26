@@ -15,12 +15,12 @@ This README is written by it too, so edits here are overwritten.
 
 | | |
 |---|---|
-| Articles | 20,803 |
-| With text | 19,393 |
-| Distinct stories, copies merged | 15,437 |
+| Articles | 21,154 |
+| With text | 19,740 |
+| Distinct stories, copies merged | 15,730 |
 | Outlets | 27 |
-| Days | Sep 30, 2026 to Nov 24, 2026 (56 days) |
-| Last updated | Nov 25, 2026 |
+| Days | Sep 30, 2026 to Nov 25, 2026 (57 days) |
+| Last updated | Nov 26, 2026 |
 
 - `articles/YYYY-MM-DD.jsonl`: the articles published that day, one JSON object per line,
   text included.
